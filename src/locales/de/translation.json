@@ -1,0 +1,4 @@
+{
+  "welcome": "Willkommen auf unserer Website!",
+  "hello_user": "Hallo, {{name}}!"
+}
